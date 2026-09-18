@@ -29,11 +29,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1788622190,
-        "narHash": "sha256-X+L9mC+8UzCSHXTgW0I9W2MfPPfd/jWffziR2zOvyUg=",
+        "lastModified": 1789756187,
+        "narHash": "sha256-OY8yBohuRWUa3gOXWEcP491uW+7GQX4IblXlIS1ZsVg=",
         "owner": "unpins",
         "repo": "nix-lib",
-        "rev": "4ff5f4efcd387e91b4f7151be8def5fdb937b716",
+        "rev": "3741fab3b3af04269253672025db9e8c1c973a04",
         "type": "github"
       },
       "original": {
