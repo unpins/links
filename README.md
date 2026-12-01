@@ -58,8 +58,6 @@ The [Releases](https://github.com/unpins/links/releases) page has standalone bin
 
 ## Build notes
 
-- **Windows:** cosmo, not mingw, because links waits on sockets, pipes and the
-  console in one `select()` call, and mingw's `select()` accepts only sockets.
 - **Not included:** the graphics mode (`links -g`: X11, framebuffer and the
   image decoders; this is the terminal browser); lzip decompression (off in
   nixpkgs).
