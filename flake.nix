@@ -21,6 +21,9 @@
       # it `links2`, which `pkgsAttr` names for nix-lib's nixpkgs lookups
       # (the Windows man page graft among them).
       name = "links";
+      # links is GPL-2.0-or-later; OpenSSL 3 (Apache-2.0) makes the binary
+      # GPL-3.0-or-later.
+      license = "GPL-3.0-or-later";
 
       # Build via the unpin-llvm engine + emit a bitcode multicall module.
       engine = "unpin-llvm";
